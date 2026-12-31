@@ -2,6 +2,12 @@
 
 A BeOS / Haiku-inspired **Vintage Machines** theme for [Omarchy](https://omarchy.org) — golden window titlebars, crisp 1px/2px bevels, official Haiku HVIF icons, custom `OMARCHY` leaves wallpaper with a native animated intro video, and Haiku-style boot/shutdown splash screens.
 
+> **Companion Plugin:** Designed to pair with **[Haiku Deskbar (`dorneles.deskbar`)](https://github.com/jvlianodorneles/deskbar)** for the full BeOS/Haiku desktop experience (compact top-right Deskbar, live Haiku status icons, grouped open windows, horizontal desktop icons with disk-usage gauge, and dynamic Trash):
+> ```bash
+> omarchy plugin install https://github.com/jvlianodorneles/deskbar
+> omarchy bar use dorneles.deskbar
+> ```
+
 ![Omaiku Desktop Preview](preview.png)
 
 ## Installation
