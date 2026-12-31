@@ -1,0 +1,273 @@
+[theme]
+group = "Vintage Machines"
+name = "Omaiku"
+description = "Yellow tabs, a right-hand Deskbar, and 1px bevels"
+mode = "light"
+
+[colors]
+accent = "#336698"
+selection = "#ffe680"
+muted = "#787878"
+splash_accent = "#ffd026"
+splash_foreground = "#ffffff"
+splash_background = "#000000"
+background = "#ffffff"
+dark_background = "#d8d8d8"
+darker_background = "#c0c0c0"
+lighter_background = "#e8e8e8"
+foreground = "#000000"
+dark_foreground = "#525252"
+light_foreground = "#000000"
+bright_foreground = "#000000"
+red = "#b81d18"
+yellow = "#8a6600"
+orange = "#a85400"
+green = "#1f7a34"
+cyan = "#0d6e7a"
+blue = "#336698"
+magenta = "#7e2d8a"
+brown = "#6e4720"
+bright_red = "#d62820"
+bright_yellow = "#9e7400"
+bright_green = "#248f3d"
+bright_cyan = "#0f8290"
+bright_blue = "#3d7ab8"
+bright_magenta = "#9638a6"
+
+[hyprland]
+layout = "floating"
+gaps_in = 3
+gaps_out = 6
+border_size = 2
+rounding = 0
+active_border = "#969696"
+inactive_border = "#b0b0b0"
+
+[hyprland.shadow]
+enabled = false
+
+[windows.titlebar]
+height = 22
+color = "#ffd026"
+color_inactive = "#e2e2e2"
+image = "titlebar/bar.svg"
+image_inactive = "titlebar/bar-inactive.svg"
+icon = false
+title = true
+font = "Noto Sans"
+font_size = 12
+font_weight = "bold"
+align = "left"
+text_color = "#000000"
+text_color_inactive = "#606060"
+padding = 4
+button_padding = 4
+buttons = [
+  { action = "close", side = "left", size = 14, image = "titlebar/close.svg", image_inactive = "titlebar/close-inactive.svg", image_hover = "titlebar/close-hover.svg" },
+  { action = "maximize", side = "right", size = 14, image = "titlebar/zoom.svg", image_inactive = "titlebar/zoom-inactive.svg", image_hover = "titlebar/zoom-hover.svg" },
+]
+
+[bar]
+position = "right"
+background = "opaque"
+left = [
+  { id = "omarchy.menu", mark = "theme", mark_size = 28, attached = true },
+  { id = "omarchy.clock", vertical_format = "HH:mm", vertical_format_alt = "dd/MM" },
+]
+center = ["omarchy.window-list"]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  "omarchy.power",
+]
+
+[dock]
+visibility = "off"
+
+[desktop]
+side = "left"
+icons = [
+  { id = "disk", label = "Omarchy" },
+  { id = "home", label = "home" },
+  { id = "trash", label = "Trash" },
+  { id = "terminal", label = "Terminal" },
+  "browser",
+  { id = "settings", label = "Preferences" },
+]
+
+[lock]
+layout = "splash"
+
+[cursors]
+name = "Adwaita"
+
+[branding]
+about = "logo.svg"
+screensaver = "logo.svg"
+
+[keyboard]
+color = "#ffd026"
+
+[browser]
+color = "#336698"
+
+[shell.bar]
+icon_file = "omaiku-icons.ttf"
+background = "#dcdcdc"
+background_alpha = 1.0
+border = "bevel(#ffffff #969696)"
+border_width = "0 0 0 2"
+text = "#000000"
+active = "#336698"
+scale_with_font = true
+size_horizontal = 28
+size_vertical = 46
+item_border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+item_border_width = 1
+active_item_border = "bevel(#888888 #b8b8b8 #e8e8e8 #ffffff)"
+active_item_border_width = 1
+
+[shell.hyprland]
+active_border = "bevel(#e8e8e8 #ffffff #b8b8b8 #888888)"
+active_border_foreground = "bevel(#e8e8e8 #ffffff #b8b8b8 #888888)"
+
+[shell.controls]
+normal_color = "#000000"
+normal_fill_alpha = 0
+normal_border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+normal_border_width = 1
+normal_border_alpha = 1.0
+hover_cursor_color = "#000000"
+hover_cursor_fill_alpha = 0.08
+hover_cursor_border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+hover_cursor_border_width = 1
+hover_cursor_border_alpha = 1.0
+focus_color = "#000000"
+focus_fill_alpha = 0.1
+focus_border = "bevel(#336698 #336698 #336698 #336698)"
+focus_border_width = 1
+focus_border_alpha = 1.0
+selected_color = "#000000"
+selected_fill_alpha = 0
+selected_border = "bevel(#888888 #b8b8b8 #e8e8e8 #ffffff)"
+selected_border_width = 1
+selected_border_alpha = 1.0
+pressed_border = "bevel(#888888 #b8b8b8 #e8e8e8 #ffffff)"
+pressed_fill_alpha = 0
+field_border = "bevel(#b8b8b8 #888888 #e8e8e8 #ffffff)"
+field_focus_border = "bevel(#336698 #336698 #336698 #336698)"
+field_background = "#ffffff"
+selection_color = "#336698"
+selection_fill_alpha = 0.25
+
+[shell.font]
+family = "Noto Sans"
+base_size = 12
+
+[shell.popups]
+background = "#dcdcdc"
+background_alpha = 1.0
+text = "#000000"
+border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+border_width = 2
+border_alpha = 1.0
+
+[shell.tooltip]
+background = "#fff8cc"
+background_alpha = 1.0
+text = "#000000"
+border = "#888888"
+border_width = 1
+border_alpha = 1.0
+
+[shell.notifications]
+background = "#dcdcdc"
+background_alpha = 1.0
+text = "#000000"
+border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+border_width = 2
+border_alpha = 1.0
+countdown = "#336698"
+
+[shell.launcher]
+background = "#dcdcdc"
+background_alpha = 1.0
+text = "#000000"
+border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+border_width = 2
+border_alpha = 1.0
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#9e9e9e"
+selected_background_alpha = 1.0
+selected_text = "#000000"
+selected_border = "#808080"
+selected_border_width = 1
+selected_border_alpha = 1.0
+
+[shell.menu]
+background = "#dcdcdc"
+background_alpha = 1.0
+text = "#000000"
+border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+border_width = 2
+border_alpha = 1.0
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#9e9e9e"
+selected_background_alpha = 1.0
+selected_text = "#000000"
+selected_border = "#808080"
+selected_border_width = 1
+selected_border_alpha = 1.0
+
+[shell.dictation]
+shape = "blocks"
+colors = "#336698 #ffd026 #1f7a34"
+height = 64
+size = 8
+
+[shell.omi]
+shape = "blocks"
+colors = "#336698 #ffd026 #1f7a34"
+
+[shell.polkit]
+background = "#dcdcdc"
+background_alpha = 1.0
+text = "#000000"
+border = "bevel(#ffffff #e8e8e8 #b8b8b8 #888888)"
+border_error = "#b81d18"
+border_width = 2
+border_alpha = 1.0
+text_error = "#b81d18"
+scrim = "#000000"
+scrim_alpha = 0.2
+accent = "#336698"
+
+[shell.lock]
+background = "#ffffff"
+background_alpha = 1.0
+text = "#000000"
+placeholder = "#525252"
+text_error = "#b81d18"
+border = "bevel(#b8b8b8 #888888 #e8e8e8 #ffffff)"
+border_active = "bevel(#336698 #336698 #336698 #336698)"
+border_error = "bevel(#b81d18 #b81d18 #b81d18 #b81d18)"
+border_width = 2
+border_alpha = 1.0
+selection = "#336698"
+selection_alpha = 0.35
+
+[shell.image_picker]
+text = "#000000"
+selected_border = "#ffd026"
+selected_border_alpha = 1.0
+unselected_border = "#888888"
+unselected_border_alpha = 0.35

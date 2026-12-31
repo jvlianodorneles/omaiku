@@ -1,0 +1,4 @@
+unpacked/
+*.bak
+*.tmp
+.DS_Store
