@@ -36,3 +36,7 @@ Pair **Omaiku** with the companion compact top-right Haiku Deskbar plugin for Om
 ![Haiku Deskbar preview](https://raw.githubusercontent.com/jvlianodorneles/deskbar/main/preview.png)
 
 👉 **[jvlianodorneles/deskbar](https://github.com/jvlianodorneles/deskbar)**
+
+## License
+
+Licensed under the [MIT License](LICENSE).
