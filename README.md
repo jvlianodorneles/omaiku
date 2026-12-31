@@ -33,4 +33,6 @@ omarchy theme set "Omaiku"
 
 Pair **Omaiku** with the companion compact top-right Haiku Deskbar plugin for Omarchy Shell (with live status icons, grouped open windows, horizontal desktop icons with the Haiku disk-usage gauge, dynamic empty/full Trash, and Haiku behind-windows + Auto-raise layering):
 
+![Haiku Deskbar preview](https://raw.githubusercontent.com/jvlianodorneles/deskbar/main/preview.png)
+
 👉 **[jvlianodorneles/deskbar](https://github.com/jvlianodorneles/deskbar)**
